@@ -1,0 +1,12 @@
+{
+  "name": "roblox-fifa-wc2026-livescore",
+  "version": "2.0.0",
+  "description": "FIFA WC 2026 Live Score API for Roblox - using free open-source data",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
